@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="For My Love" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#d95d78" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Make a Wish — Happy Birthday 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="hearts-canvas"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-heart">♥</span>
+        <span>For My Love</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="letter.html">Love Letter</a></li>
+        <li><a href="memories.html">Memories</a></li>
+        <li><a href="reasons.html">Reasons</a></li>
+        <li><a href="wishes.html" class="active">Make a Wish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <span class="page-eyebrow">Birthday Celebration</span>
+      <h1>Close Your Eyes &amp; Make a Wish</h1>
+      <p>Tap each candle on your birthday cake to blow it out!</p>
+    </div>
+
+    <section class="glass-card cake-stage">
+      <div class="candles-row" aria-label="Birthday candles">
+        <button class="candle-btn" type="button" title="Blow out candle">🕯️</button>
+        <button class="candle-btn" type="button" title="Blow out candle">🕯️</button>
+        <button class="candle-btn" type="button" title="Blow out candle">🕯️</button>
+        <button class="candle-btn" type="button" title="Blow out candle">🕯️</button>
+        <button class="candle-btn" type="button" title="Blow out candle">🕯️</button>
+      </div>
+
+      <div class="cake-display" aria-hidden="true">🎂</div>
+
+      <p id="wish-message" class="wish-message"></p>
+
+      <div style="margin-top: 1.5rem;">
+        <button id="relight-btn" class="btn btn-secondary" type="button">
+          Relight Candles ✨
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Made with all my love for your birthday ♥
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
